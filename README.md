@@ -1,4 +1,7 @@
 # WasteWise | AI Circular Economy
+
+> **Research prototype — not production ready.** Fixed simulated Plastic Bottle classification and random backend category; no computer vision, camera capture or actual reward redemption. Demonstration only; not a production service. Original feature descriptions below are aspirations rather than verified capabilities. See [audit notes](docs/AUDIT-2026-12-30.md).
+
 > A Vitarn-HQ Project Factory Production
 
 ![Eco Dashboard](https://img.shields.io/badge/UI-Modern_Eco_Pro-emerald)
